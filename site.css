@@ -1,0 +1,9 @@
+:root {
+  --container-width: 1140px;
+  --page-gutter: 24px;
+}
+
+.wrap {
+  width: min(var(--container-width), calc(100% - 2 * var(--page-gutter)));
+  margin-inline: auto;
+}
