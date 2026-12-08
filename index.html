@@ -38,6 +38,9 @@
   header { padding: 28px 0 0; }
   .brand { display: inline-flex; align-items: center; gap: 12px; font-weight: 700; font-size: 1.15rem; letter-spacing: 0.01em; text-decoration: none; }
   .brand svg { width: 36px; height: 36px; }
+  .nav { display: flex; align-items: center; justify-content: space-between; gap: 24px; }
+  .nav-link { color: var(--muted); text-decoration: none; font-size: 0.95rem; }
+  .nav-link:hover { color: var(--text); }
 
   .hero { display: grid; grid-template-columns: 1.05fr 0.95fr; gap: 56px; align-items: center; padding: 72px 0 88px; }
   h1 { margin: 0 0 20px; font-size: clamp(2.3rem, 5.4vw, 3.7rem); line-height: 1.04; letter-spacing: -0.025em; font-weight: 700; }
@@ -97,6 +100,7 @@
 
 <header>
   <div class="wrap">
+    <div class="nav">
     <a class="brand" href="#top" aria-label="Veloce home">
       <svg viewBox="0 0 1024 1024" aria-hidden="true">
         <rect width="1024" height="1024" rx="228" fill="#2A2D33"/>
@@ -107,6 +111,8 @@
       </svg>
       Veloce
     </a>
+    <a class="nav-link" href="about.html">About</a>
+    </div>
   </div>
 </header>
 
@@ -188,7 +194,7 @@
 </main>
 
 <footer>
-  <div class="wrap">Veloce. Use it only for files you have the right to download.</div>
+  <div class="wrap">Veloce. Use it only for files you have the right to download. <a href="about.html">About Veloce</a></div>
 </footer>
 
 <script>
